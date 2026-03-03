@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luis Eduardo — Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-logo">Luis.dev</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#habilidades">Stack</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="inicio" class="hero">
+        <div class="hero-text">
+            <p class="hero-eyebrow">Front-End Developer</p>
+            <h1>Luis<br><em>Eduardo</em><br>Ramos T.</h1>
+            <p class="hero-desc">Estudiante de TI apasionado por crear experiencias digitales atractivas e interactivas — combinando diseño moderno con elementos 3D para interfaces visualmente impactantes.</p>
+            <div class="hero-cta">
+                <a href="#proyectos" class="btn-primary">Ver Proyectos <i class="fas fa-arrow-right"></i></a>
+                <a href="#contacto" class="btn-ghost">Contactar</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="photo-frame">
+                <div class="photo-inner">
+                    <img src="assets/yo.jpeg" alt="Luis Eduardo Ramos Tagliabue">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos">
+        <p class="section-label reveal">Trabajos</p>
+        <h2 class="section-title reveal">Proyectos <span>seleccionados</span></h2>
+        <div class="projects-grid">
+
+            <div class="card reveal">
+                <div class="card-img"><img src="assets/astren.png" alt="Astren App"></div>
+                <div class="card-body">
+                    <p class="card-num">01 / 04</p>
+                    <h3>Astren App</h3>
+                    <p>Dashboard de app profesional escalable con diseño minimalista de alto impacto.</p>
+                    <div class="tags">
+                        <span>HTML</span><span>SCSS</span><span>JS</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/Argosui/WeatherApp" target="_blank"><i class="fab fa-github"></i> Código</a>
+                        <a href="https://astren.app" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card reveal">
+                <div class="card-img"><img src="assets/appClima.png" alt="App Clima"></div>
+                <div class="card-body">
+                    <p class="card-num">02 / 04</p>
+                    <h3>App de Clima</h3>
+                    <p>App de clima en tiempo real con consumo de APIs para condiciones meteorológicas del día.</p>
+                    <div class="tags">
+                        <span>HTML</span><span>SCSS</span><span>JS</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/Argosui/WeatherApp" target="_blank"><i class="fab fa-github"></i> Código</a>
+                        <a href="https://wonderful-gelato-1c6ac8.netlify.app" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card reveal">
+                <div class="card-img"><img src="assets/landingPage.png" alt="Landing Page"></div>
+                <div class="card-body">
+                    <p class="card-num">03 / 04</p>
+                    <h3>Landing Page Corporativa</h3>
+                    <p>Diseño totalmente responsivo con animaciones suaves y optimización SEO.</p>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/Argosui/LandingPage" target="_blank"><i class="fab fa-github"></i> Código</a>
+                        <a href="https://landing-page-ecru-nine-94.vercel.app" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card reveal">
+                <div class="card-img"><img src="assets/sistemaSolar.png" alt="Sistema Solar"></div>
+                <div class="card-body">
+                    <p class="card-num">04 / 04</p>
+                    <h3>Sistema Solar 3D</h3>
+                    <p>Página con modelos 3D y animaciones con scroll usando Three.js y GSAP.</p>
+                    <div class="tags">
+                        <span>Vite.js</span><span>Three.js</span><span>GSAP</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/Argosui/SistemaSolar" target="_blank"><i class="fab fa-github"></i> Código</a>
+                        <a href="https://sistema-solar-three-delta.vercel.app" target="_blank"><i class="fas fa-external-link-alt"></i> Demo</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades">
+        <p class="section-label reveal">Tecnologías</p>
+        <h2 class="section-title reveal">Tech <span>Stack</span></h2>
+        <div class="skills-grid">
+            <div class="skill-item reveal"><span class="skill-dot"></span>HTML5</div>
+            <div class="skill-item reveal"><span class="skill-dot"></span>CSS3 / SASS</div>
+            <div class="skill-item reveal"><span class="skill-dot"></span>JavaScript ES6+</div>
+            <div class="skill-item reveal"><span class="skill-dot"></span>Bootstrap</div>
+            <div class="skill-item reveal"><span class="skill-dot"></span>Git & GitHub</div>
+            <div class="skill-item reveal"><span class="skill-dot"></span>Kotlin</div>
+            <div class="skill-item reveal"><span class="skill-dot"></span>Responsive Design</div>
+            <div class="skill-item reveal"><span class="skill-dot"></span>Redes</div>
+            <div class="skill-item reveal"><span class="skill-dot"></span>n8n</div>
+            <div class="skill-item reveal"><span class="skill-dot"></span>Three.js</div>
+            <div class="skill-item reveal"><span class="skill-dot"></span>GSAP</div>
+            <div class="skill-item reveal"><span class="skill-dot"></span>Cloud</div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACTO -->
+    <footer id="contacto">
+        <div class="footer-inner">
+            <div>
+                <h2 class="footer-title reveal">¿Tienes un<br>proyecto en <em>mente?</em></h2>
+                <p class="footer-desc reveal">Estoy disponible para colaboraciones, freelance y oportunidades de trabajo. Escríbeme y hagamos algo increíble juntos.</p>
+                <a href="mailto:luistagliab@gmail.com" class="btn-primary reveal">
+                    <i class="fas fa-envelope"></i> luistagliab@gmail.com
+                </a>
+            </div>
+            <div class="footer-right">
+                <div class="socials reveal">
+                    <a href="https://www.linkedin.com/in/luis-eduardo-ramos-1193222b3/" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Argosui" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/eduu_1405?igsh=MWh4MWs5anh1N25iNA==" title="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Luis Eduardo Ramos Tagliabue</p>
+                <p>Mazatlán, Sinaloa — MX</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
